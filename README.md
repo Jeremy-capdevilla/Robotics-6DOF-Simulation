@@ -38,16 +38,23 @@ The main objectives of this project are:
 | **Modeling Convention** | Modified Denavit-Hartenberg (MDH)      |
 | **Simulation Platform** | MATLAB / Simulink / Simscape Multibody |
 
+
+
 ### Robot Structure
+
+![Robot in Simscape](images/robot_simulink.png)
 
 *Figure 1: 6-DOF robot model in Simscape Multibody environment*
 
+![DH Parameters Table](images/DH_table.png)
+
 *Figure 2: Denavit-Hartenberg parameters table*
+
+![Link Information](images/link_information.PNG)
 
 *Figure 3: Link mass and inertia properties*
 
 ---
-
 ## 📦 Project Structure
 
 ### Simulink Models
