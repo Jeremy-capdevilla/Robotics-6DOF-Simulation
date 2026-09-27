@@ -9,7 +9,7 @@ The project covers comprehensive kinematic and dynamic analysis, implementation 
 **Authors:**
 
 * Kianoush abbaslou
-* amirmahdi Alikhani
+
 
 
 **Date:** Spring 2025
